@@ -1,32 +1,35 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Tamilselvan Ranganathan</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css"
-        integrity="sha512-MV7K8+y+gLIBoVD59lQIYicR65iaqukzvf/nwasF0nqhPay5w/9lJmVM2hMDcnK1OnMGCdVK+iQrJ7lzPJQd1w=="
-        crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/js/all.min.js"
-        integrity="sha512-rpLlll167T5LJHwp0waJCh3ZRf7pO6IT1+LZOhAyP6phAirwchClbTZV3iqL3BMrVxIYRbzGTpli4rfxsCK6Vw=="
-        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description"
+        content="Tamil Selvan R. — Lead - Technology & Full-Stack .NET, Angular, and Azure Cloud Developer." />
+    <title>Tamil Selvan R. | Lead - Technology &amp; Full-Stack Developer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-GLhlTQ8iRABdZLl6O3oVMWSktQOp6b7In1Zl3/Jr59b6EGGoI1aFkw7cmDA6j6gD" crossorigin="anonymous">
-    <link href='https://fonts.googleapis.com/css?family=Poppins' rel='stylesheet'>
-    <link href='styles/style.css' rel='stylesheet'>
+        integrity="sha384-GLhlTQ8iRABdZLl6O3oVMWSktQOp6b7In1Zl3/Jr59b6EGGoI1aFkw7cmDA6j6gD" crossorigin="anonymous" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="styles/style.css" rel="stylesheet" />
 </head>
 
 <body>
-    <nav class="navbar navbar-expand-lg nav-menu-bg">
-        <div class="container-fluid">
-            <a class="nav-menu-brand" href="#"><i class="fa-solid fa-landmark-flag"></i>TR</a>
+    <nav class="navbar navbar-expand-lg sticky-top nav-menu-bg">
+        <div class="container">
+            <a class="nav-menu-brand" href="#aboutme">
+                <span class="brand-badge">TR</span>
+                <span>Tamil Selvan R.</span>
+            </a>
+
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
                 data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
                 aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
+
             <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <ul class="navbar-nav ms-auto me-3 mb-2 mb-lg-0">
                     <li class="nav-item">
                         <a class="nav-menu-item nav-menu-active" aria-current="page" href="#aboutme">About</a>
                     </li>
@@ -40,283 +43,314 @@
                         <a class="nav-menu-item" href="#contact">Contact</a>
                     </li>
                 </ul>
-                <div class="d-flex me-2">
-                    <input type="checkbox" class="checkbox" id="btntoggle">
-                    <label for="btntoggle" class="label">
-                        <i class="fa-solid fa-moon"></i>
-                        <i class="fa-solid fa-sun"></i>
-                        <div class='ball'>
+
+                <div class="theme-toggle-wrap">
+                    <input type="checkbox" class="checkbox" id="btntoggle" aria-label="Toggle dark mode" />
+                    <label for="btntoggle" class="label" title="Toggle Dark / Light Mode">
+                        <i class="fa-solid fa-moon" aria-hidden="true"></i>
+                        <i class="fa-solid fa-sun" aria-hidden="true"></i>
+                        <div class="ball"></div>
                     </label>
                 </div>
             </div>
         </div>
     </nav>
 
-    <div class="container">
-        <section id="aboutme">
-            <div class="row mt-4">
-                <div class="col-3"></div>
-                <div class="col-6 text-center">
-                    <div class="text-center">
-                        <img src="image/Tamilselvan_Image-1.png" style="width: 270px; height: 280px;border-radius: 200px;"
-                            alt="Tamilselvan Ranganathan">
+    <main class="container py-4">
+        <!-- About / Hero -->
+        <section id="aboutme" class="section-block pt-2">
+            <div class="pro-card hero-card">
+                <div class="row align-items-center g-4 pb-4 border-bottom">
+                    <div class="col-12 col-md-auto text-center">
+                        <img src="image/Tamilselvan_Image-1.png" class="profile-avatar" alt="Tamil Selvan R." />
                     </div>
-                    <h2 class="text-color">Tamil selvan R.</h2>
-                </div>
-                <div class="col-3"></div>
-            </div>
-            <div class="row">
-                <div class="col-2"></div>
-                <div class="col-8">
-                    <div class="content is-normal">
-                        <ul>
-                            <li><strong>Experienced Web Application Developer with <span id="totalExp">9 years and 7
-                                        months</span></strong> of consistent high performance.</li>
-                            <li><strong>Proficient in:</strong> ASP.NET Core, MVC, C#, Web API, Web Services, Angular,
-                                JavaScript, jQuery, CSS, HTML, and SQL Server.</li>
-                            <li><strong>Designed & Developed N-tier web applications </strong>using <strong>ASP.NET Core
-                                    and Angular</strong>, secured with JWT tokens.</li>
-                            <li><strong>Strong grasp of .NET Core concepts:</strong> Implemented Dependency Injection,
-                                Middleware, and Session Management.</li>
-                            <li><strong>Azure Cloud Expertise:</strong> Worked with <strong>Azure Functions, Azure
-                                    Service Bus,
-                                    Azure Cosmos DB, and Azure Search.</strong></li>
-                            <li><strong>SQL Server Specialist:</strong> Skilled in database design, development (Tables,
-                                Views, Functions, Stored Procedures), and comprehensive maintenance.</li>
-                            <li><strong>Additional Database Experience: MongoDB</strong> and <strong>Firebase.</strong>
-                            </li>
-                            <li><strong>Third-Party Libraries:</strong> Hands-on experience with
-                                <strong>NServiceBus.</strong>
-                            </li>
-                            <li><strong>Agile Team Contributor:</strong> Proven ability to thrive in fast-paced Agile
-                                software development environments.</li>
-                            <li><strong>Technical Documentation:</strong> Capable of creating detailed documentation for
-                                system components, development environments, and implementation plans.</li>
-                            <li><strong>Leveraging AI Tools:</strong> Utilizes <strong>GitHub Copilot, Google Gemini,
-                                    and Pieces
-                                    for Developers</strong> for enhanced productivity.</li>
-                        </ul>
+                    <div class="col-12 col-md text-center text-md-start">
+                        <h1 class="hero-title">Tamil Selvan R.</h1>
+                        <p class="hero-subtitle">Lead - Technology &middot; Full-Stack .NET, Angular &amp; Azure Developer</p>
+                        <div class="hero-meta justify-content-center justify-content-md-start mb-3">
+                            <span><i class="fa-solid fa-briefcase" aria-hidden="true"></i> <strong id="totalExp">10+ years</strong> experience</span>
+                            <span><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Chennai, India</span>
+                        </div>
+                        <div class="d-flex flex-wrap gap-2 justify-content-center justify-content-md-start">
+                            <a class="a-link" href="https://www.linkedin.com/in/tamilselvan-ranganathan-91399622/"
+                                target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-linkedin" aria-hidden="true"></i> LinkedIn
+                            </a>
+                            <a class="a-link" href="https://github.com/ranganathanselvan" target="_blank"
+                                rel="noopener noreferrer">
+                                <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+                            </a>
+                            <a class="btn-accent" href="mailto:ranganathanselvan@gmail.com">
+                                <i class="fa-solid fa-envelope" aria-hidden="true"></i> Email Me
+                            </a>
+                        </div>
                     </div>
                 </div>
-                <div class="col-2"></div>
-            </div>
-            <div class="row mt-3">
-                <div class="col-3"></div>
-                <div class="col-3 text-center">
-                    <a class="a-link" href="https://www.linkedin.com/in/tamilselvan-ranganathan-91399622/">
-                        <i class="fa-brands fa-linkedin"></i> Linked In</a>
-                </div>
-                <div class="col-3 text-center">
-                    <a class="a-link" href="https://github.com/ranganathanselvan">
-                        <i class="fa-brands fa-github"></i> Github</a>
-                </div>
-                <div class="col-3"></div>
+
+                <ul class="summary-list">
+                    <li><strong>Experienced Web Application Developer</strong> with consistent high performance across enterprise systems.</li>
+                    <li><strong>Proficient in:</strong> ASP.NET Core, MVC, C#, VB.NET, Web API, Web Services, Angular, JavaScript, jQuery, CSS, HTML, and SQL Server.</li>
+                    <li><strong>N-Tier Architecture:</strong> Designed and developed applications using <strong>ASP.NET Core and Angular</strong>, secured with JWT tokens.</li>
+                    <li><strong>.NET Core Expertise:</strong> Implemented Dependency Injection, Middleware, and Session Management.</li>
+                    <li><strong>Azure Cloud Expertise:</strong> Worked with <strong>Azure Functions, Service Bus, Cosmos DB, Blob Storage, and Azure Search</strong>.</li>
+                    <li><strong>SQL Server Specialist:</strong> Skilled in database design, Tables, Views, Functions, Stored Procedures, and maintenance.</li>
+                    <li><strong>NoSQL &amp; Messaging:</strong> Hands-on experience with <strong>MongoDB, Firebase</strong>, and <strong>NServiceBus</strong>.</li>
+                    <li><strong>Agile &amp; Documentation:</strong> Proven contributor in fast-paced Agile teams delivering technical architecture and implementation documentation.</li>
+                    <li><strong>AI-Assisted Development:</strong> Utilizes <strong>GitHub Copilot, Google Gemini, and Pieces for Developers</strong> for enhanced productivity.</li>
+                </ul>
             </div>
         </section>
-        <section id="experience" class="py-5">
-            <div class="row">
-                <div class="col-3"></div>
-                <div class="col-6 text-center">
-                    <h2 class="header-text-color">Experience</h2>
-                </div>
-                <div class="col-3"></div>
+
+        <!-- Experience -->
+        <section id="experience" class="section-block">
+            <div class="section-heading">
+                <h2>Experience</h2>
+                <span class="heading-accent"></span>
             </div>
-            <div class="row mt-4">
-                <div class="col-3"></div>
-                <div class="col-6">
+
+            <div class="row justify-content-center">
+                <div class="col-12 col-lg-9">
                     <ul class="timeline">
-                        <li class="timeline-item mb-5">
-                            <h5 class="header-text-color">Aziro Technologies (formerly MSys Technologies)</h5>
-                            <p style="margin-bottom: 0px;"><small>March 2022 - Till date</small></p>
-                            <p style="margin-bottom: 0px;"><small>Lead - Technology</small></p>
+                        <li class="timeline-item">
+                            <div class="pro-card exp-card">
+                                <div class="d-flex flex-wrap justify-content-between align-items-start gap-2">
+                                    <h3 class="exp-company">Aziro Technologies (formerly MSys Technologies)</h3>
+                                    <span class="period-badge">March 2022 &ndash; Till date</span>
+                                </div>
+                                <p class="exp-role">Lead - Technology</p>
+                            </div>
                         </li>
 
-                        <li class="timeline-item mb-5">
-                            <h5 class="header-text-color">Rencata (SSG Consulting Pvt. Ltd.)</h5>
-                            <p style="margin-bottom: 0px;"><small>Dec 2019 - March 2022</small></p>
-                            <p style="margin-bottom: 0px;"><small>Assistant Technical Lead</small></p>
+                        <li class="timeline-item">
+                            <div class="pro-card exp-card">
+                                <div class="d-flex flex-wrap justify-content-between align-items-start gap-2">
+                                    <h3 class="exp-company">Rencata (SSG Consulting Pvt. Ltd.)</h3>
+                                    <span class="period-badge">Dec 2019 &ndash; March 2022</span>
+                                </div>
+                                <p class="exp-role">Assistant Technical Lead</p>
+                            </div>
                         </li>
 
-                        <li class="timeline-item mb-5">
-                            <h5 class="header-text-color">Infosys Ltd.</h5>
-                            <p style="margin-bottom: 0px;"><small>Nov 2014 - Dec 2019</small></p>
-                            <p style="margin-bottom: 0px;"><small>Senior Associate Consultant</small></p>
+                        <li class="timeline-item">
+                            <div class="pro-card exp-card">
+                                <div class="d-flex flex-wrap justify-content-between align-items-start gap-2">
+                                    <h3 class="exp-company">Infosys Ltd.</h3>
+                                    <span class="period-badge">Nov 2014 &ndash; Dec 2019</span>
+                                </div>
+                                <p class="exp-role">Senior Associate Consultant</p>
+                            </div>
                         </li>
 
-                        <li class="timeline-item mb-5">
-                            <h5 class="header-text-color">Nsoft (India) Services Pvt. Ltd.</h5>
-                            <p style="margin-bottom: 0px;"><small>May 2012 - Oct 2014</small></p>
-                            <p style="margin-bottom: 0px;"><small>Software Engineer</small></p>
+                        <li class="timeline-item">
+                            <div class="pro-card exp-card">
+                                <div class="d-flex flex-wrap justify-content-between align-items-start gap-2">
+                                    <h3 class="exp-company">Nsoft (India) Services Pvt. Ltd.</h3>
+                                    <span class="period-badge">May 2012 &ndash; Oct 2014</span>
+                                </div>
+                                <p class="exp-role">Software Engineer</p>
+                            </div>
                         </li>
                     </ul>
                 </div>
-                <div class="col-3"></div>
             </div>
         </section>
-        <section id="portfolio">
-            <div class="row">
-                <div class="col-3"></div>
-                <div class="col-6 text-center">
-                    <h2 class="header-text-color">Portfolio</h2>
-                </div>
-                <div class="col-3"></div>
+
+        <!-- Portfolio -->
+        <section id="portfolio" class="section-block">
+            <div class="section-heading">
+                <h2>Portfolio</h2>
+                <span class="heading-accent"></span>
             </div>
-            <div class="row">
-                <div class="col-sm-1"></div>
-                <div class="col-sm-10">
-                    <div class="row">
-                        <div class="col-sm-4">
-                            <p>
-                            <h5>UNO (Unified Onboarding system)</h5> <small>(Feb 2023 – Till Date)</small></p>
-                            <p><strong>Project Overview:</strong> UNO is the merchant onboarding system. it is used to
-                                manage Merchant's personal info, Owner of the business, Merchant corporation
-                                information, Type of the terminals to use, Equiment they have to signed up for.
+
+            <div class="row g-4">
+                <div class="col-12 col-md-6">
+                    <article class="pro-card project-card">
+                        <div>
+                            <div class="d-flex flex-wrap justify-content-between align-items-start gap-2">
+                                <h3 class="project-title">UNO (Unified Onboarding System)</h3>
+                                <span class="period-badge">Jan 2023 &ndash; Present</span>
+                            </div>
+                            <p class="project-desc">
+                                UNO is Nuvei's internal underwriting and merchant management application. Teams use it to
+                                review merchant applications, approve products such as credit card processing and ACH,
+                                and keep each merchant's records up to date. It works with the online Sales Center,
+                                where applications are submitted, and with Nuvei Connect, where approved merchants are
+                                set up. It also has a My Reports area that gives staff the numbers they need &mdash;
+                                taking a merchant from application to approval and supporting them afterward.
                             </p>
-                            <p><strong>Technologies Used:</strong> VB.net, C#.net , Web Service, Web API, JavaScript, SQL
-                                Server, C# Windows Services.</p>
                         </div>
-                        <div class="col-sm-4">
-                            <p>
-                            <h5>SEED</h5> <small>(Mar 2022 – Jan 2023)</small></p>
-                            <p><strong>Project Overview:</strong> SEED is Vending management software to maintain and
-                                optimize the
-                                machines, simplify the routes to restock the machines, Track and analyze the real-time
-                                sales information, Stock management.
+                        <div class="tag-list">
+                            <span class="tech-tag tech-tag-accent">C#</span>
+                            <span class="tech-tag tech-tag-accent">ASP.NET Core</span>
+                            <span class="tech-tag">VB.NET</span>
+                            <span class="tech-tag">Web API</span>
+                            <span class="tech-tag">Web Services</span>
+                            <span class="tech-tag">SQL Server</span>
+                            <span class="tech-tag tech-tag-accent">AI: Copilot</span>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6">
+                    <article class="pro-card project-card">
+                        <div>
+                            <div class="d-flex flex-wrap justify-content-between align-items-start gap-2">
+                                <h3 class="project-title">SEED</h3>
+                                <span class="period-badge">Mar 2022 &ndash; Jan 2023</span>
+                            </div>
+                            <p class="project-desc">
+                                SEED is a vending management software platform designed to maintain and optimize vending
+                                machines, simplify restocking routes, track and analyze real-time sales information, and
+                                streamline stock management.
                             </p>
-                            <p><strong>Technologies Used:</strong> C#, ASP.NET Core, MVC, Web API, JavaScript, SQL
-                                Server, Azure (Service
-                                Bus, Blob)</p>
                         </div>
-                        <div class="col-sm-4">
-                            <p>
-                            <h5>CUDL</h5><small>(JAN 2020 – Mar 2022)</small></p>
-                            <p><strong>Project Overview:</strong> CUDL (Credit Union Dealer Lending) is a service
-                                through which individuals are able to get loans at auto dealerships which are financed
-                                through a credit union (with their rates) instead of the dealership and its rates.</p>
-                            <p><strong>Technologies Used:</strong> C#, ASP.NET Core, MVC, Angular, Web API, JavaScript,
-                                NServiceBus, SQL Server, Mongo DB, Cosmo DB, Azure Search, Firebase.</p>
+                        <div class="tag-list">
+                            <span class="tech-tag tech-tag-accent">C#</span>
+                            <span class="tech-tag tech-tag-accent">ASP.NET Core</span>
+                            <span class="tech-tag">MVC</span>
+                            <span class="tech-tag">Web API</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">SQL Server</span>
+                            <span class="tech-tag">Azure Service Bus</span>
+                            <span class="tech-tag">Azure Blob</span>
                         </div>
-                    </div>
+                    </article>
                 </div>
-                <div class="col-sm-1"></div>
-            </div>
-            <div class="row">
-                <div class="col-sm-1"></div>
-                <div class="col-sm-10">
-                    <div class="row">
-                        <div class="col-sm-4">
-                            <p>
-                            <h5>Digital Decline – Print Automation</h5><small>(Feb 2019 - Dev 2019)</small></p>
-                            <p><strong>Project Overview:</strong> Automating the manual post composition process using
-                                Inspire Designer and Inspire Scaler. End customer are expecting their proposal, Account
-                                Opening form, Brochure and other static document in paper.</p>
-                            <p><strong>Technologies Used:</strong> NodeJS, C#, Web API Core, JavaScript, Inspire
-                                Designer, Inspire Scaler</p>
+
+                <div class="col-12 col-md-6">
+                    <article class="pro-card project-card">
+                        <div>
+                            <div class="d-flex flex-wrap justify-content-between align-items-start gap-2">
+                                <h3 class="project-title">CUDL (Credit Union Direct Lending)</h3>
+                                <span class="period-badge">Jan 2020 &ndash; Mar 2022</span>
+                            </div>
+                            <p class="project-desc">
+                                CUDL is a service through which individuals can secure auto dealership loans financed
+                                directly through a credit union with competitive rates instead of dealership financing,
+                                streamlining pre-approvals and loan decisions.
+                            </p>
                         </div>
-                        <div class="col-sm-4">
+                        <div class="tag-list">
+                            <span class="tech-tag tech-tag-accent">C#</span>
+                            <span class="tech-tag tech-tag-accent">ASP.NET Core</span>
+                            <span class="tech-tag">MVC</span>
+                            <span class="tech-tag">Angular</span>
+                            <span class="tech-tag">Web API</span>
+                            <span class="tech-tag">NServiceBus</span>
+                            <span class="tech-tag">SQL Server</span>
+                            <span class="tech-tag">MongoDB</span>
+                            <span class="tech-tag">Cosmos DB</span>
+                            <span class="tech-tag">Azure Search</span>
+                            <span class="tech-tag">Firebase</span>
                         </div>
-                        <div class="col-sm-4">
-                        </div>
-                    </div>
+                    </article>
                 </div>
-                <div class="col-sm-1"></div>
+
+                <div class="col-12 col-md-6">
+                    <article class="pro-card project-card">
+                        <div>
+                            <div class="d-flex flex-wrap justify-content-between align-items-start gap-2">
+                                <h3 class="project-title">Digital Decline &ndash; Print Automation</h3>
+                                <span class="period-badge">Feb 2019 &ndash; Dec 2019</span>
+                            </div>
+                            <p class="project-desc">
+                                Automated the manual post-composition workflow using Inspire Designer and Inspire Scaler,
+                                replacing manual home-office merging of proposals, account opening forms, brochures, and
+                                static customer documents.
+                            </p>
+                        </div>
+                        <div class="tag-list">
+                            <span class="tech-tag tech-tag-accent">C#</span>
+                            <span class="tech-tag tech-tag-accent">Web API Core</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Inspire Designer</span>
+                            <span class="tech-tag">Inspire Scaler</span>
+                        </div>
+                    </article>
+                </div>
             </div>
         </section>
-        <section id="ads">
-            <div class="row">
-                <div class="col-12">
-                    <!--Begin: Star-Clicks.com HTML Code-->
-                    <script type='text/javascript'
-                        src='https://www.star-clicks.com/secure/ads.php?pid=77821292853333342'>
-                        </script><!-- End: Star-Clicks.com -->
+    </main>
+
+    <footer id="contact" class="site-footer">
+        <div class="container">
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-3">
+                <div>
+                    <h3 class="h5 fw-bold mb-1">Tamil Selvan R.</h3>
+                    <p class="footer-muted mb-0">Chennai, India</p>
+                </div>
+                <div class="d-flex flex-wrap gap-2">
+                    <a class="a-link" href="https://www.linkedin.com/in/tamilselvan-ranganathan-91399622/"
+                        target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-linkedin" aria-hidden="true"></i> LinkedIn
+                    </a>
+                    <a class="a-link" href="https://github.com/ranganathanselvan" target="_blank"
+                        rel="noopener noreferrer">
+                        <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+                    </a>
+                    <a id="btnEmailMe" class="btn-accent" href="mailto:ranganathanselvan@gmail.com">
+                        <i class="fa-solid fa-envelope" aria-hidden="true"></i> ranganathanselvan@gmail.com
+                    </a>
                 </div>
             </div>
-        </section>
-        <section id="contact" class="py-5">
-            <div class="row">
-                <div class="col-3"></div>
-                <div class="col-6 text-center">
-                    <h2 class="header-text-color">Contact</h2>
-                </div>
-                <div class="col-3"></div>
-            </div>
-            <div class="row">
-                <div class="col-3"></div>
-                <div class="col-6 text-center">
-                    <p style="margin-bottom: 0px;">Tamil selvan R.</p>
-                    <p>Chennai, India</p>
-                    <a id="btnEmailMe" class="a-link" href="mailto:ranganathanselvan@gmail.com">Email Me</a>
-                </div>
-                <div class="col-3"></div>
-            </div>
-        </section>
-    </div>
+        </div>
+    </footer>
 
     <script>
-        const toggleButton = document.getElementById('btntoggle');
+        (function () {
+            const toggleButton = document.getElementById("btntoggle");
+            const savedDark = localStorage.getItem("index-dark-mode") === "true";
 
-        toggleButton.addEventListener('click', () =>
-        {
-            document.body.classList.toggle('dark-mode');
-        });
+            if (savedDark) {
+                document.body.classList.add("dark-mode");
+                toggleButton.checked = true;
+            }
 
-        function dateDiff(startingDate, endingDate)
-        {
-            var startDate = new Date(new Date(startingDate).toISOString().substr(0, 10));
-            if (!endingDate)
-            {
-                endingDate = new Date().toISOString().substr(0, 10);    // need date in YYYY-MM-DD format
-            }
-            var endDate = new Date(endingDate);
-            if (startDate > endDate)
-            {
-                var swap = startDate;
-                startDate = endDate;
-                endDate = swap;
-            }
-            var startYear = startDate.getFullYear();
-            var february = (startYear % 4 === 0 && startYear % 100 !== 0) || startYear % 400 === 0 ? 29 : 28;
-            var daysInMonth = [31, february, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
+            toggleButton.addEventListener("change", () => {
+                const isDark = toggleButton.checked;
+                document.body.classList.toggle("dark-mode", isDark);
+                localStorage.setItem("index-dark-mode", String(isDark));
+            });
 
-            var yearDiff = endDate.getFullYear() - startYear;
-            var monthDiff = endDate.getMonth() - startDate.getMonth();
-            if (monthDiff < 0)
-            {
-                yearDiff--;
-                monthDiff += 12;
-            }
-            var dayDiff = endDate.getDate() - startDate.getDate();
-            if (dayDiff < 0)
-            {
-                if (monthDiff > 0)
-                {
-                    monthDiff--;
-                } else
-                {
-                    yearDiff--;
-                    monthDiff = 11;
+            // Highlight active nav item and close mobile menu on click
+            const navLinks = document.querySelectorAll(".nav-menu-item");
+            const navCollapse = document.getElementById("navbarSupportedContent");
+            navLinks.forEach((link) => {
+                link.addEventListener("click", () => {
+                    navLinks.forEach((l) => l.classList.remove("nav-menu-active"));
+                    link.classList.add("nav-menu-active");
+                    if (navCollapse.classList.contains("show") && window.bootstrap) {
+                        bootstrap.Collapse.getOrCreateInstance(navCollapse).hide();
+                    }
+                });
+            });
+
+            function calculateExperience(startDateStr) {
+                const start = new Date(startDateStr);
+                const end = new Date();
+
+                let years = end.getFullYear() - start.getFullYear();
+                let months = end.getMonth() - start.getMonth();
+
+                if (end.getDate() < start.getDate()) {
+                    months--;
                 }
-                dayDiff += daysInMonth[startDate.getMonth()];
-            }
-            if (dayDiff >= 10)
-            {
-                monthDiff++;
-            }
-            if (monthDiff == 12)
-            {
-                yearDiff++;
-            }
-            if (monthDiff == 0 || monthDiff == 12)
-            {
-                return yearDiff + ' Years';
-            } else
-            {
-                return yearDiff + ' years ' + monthDiff + ' months'
-            }
-        }
+                if (months < 0) {
+                    years--;
+                    months += 12;
+                }
 
-        const yearsOfExperience = dateDiff('2012-05-02');
-        document.getElementById('totalExp').innerHTML = yearsOfExperience;
+                const yearLabel = years === 1 ? "year" : "years";
+                if (months === 0) {
+                    return `${years} ${yearLabel}`;
+                }
+                const monthLabel = months === 1 ? "month" : "months";
+                return `${years} ${yearLabel} ${months} ${monthLabel}`;
+            }
+
+            document.getElementById("totalExp").textContent = calculateExperience("2012-05-02");
+        })();
     </script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-w76AqPfDkMBDXo30jS1Sgez6pr3x5MlQ1ZAGC+nuZB+EYdgRZgiwxhTBTkF7CXvN"
