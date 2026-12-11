@@ -1,606 +1,1071 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Tamilselvan</title>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.3/css/bulma.min.css" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" />
-  <script src="https://use.fontawesome.com/4d7fdecfba.js"></script>
-</head>
+  <meta name="description"
+    content="Tamil Selvan R. — Technical Lead & Full-Stack .NET, Angular, and Azure Cloud Developer with 10+ years of experience." />
+  <title>Tamil Selvan R. | Technical Lead &amp; Full-Stack Developer</title>
 
-<body class="has-navbar-fixed-top">
-  <nav class="navbar is-fixed-top is-primary">
-    <div class="navbar-brand">
-      <a class="navbar-item" href="b-index.html">
-        <span><strong>Tamilselvan R.</strong></span>
-      </a>
-      <div class="navbar-burger" data-target="navbarExampleTransparentExample">
-        <span></span>
-        <span></span>
-        <span></span>
-      </div>
-    </div>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
 
-    <div id="navbarExampleTransparentExample" class="navbar-menu">
-      <div class="navbar-start">
-        <a class="navbar-item" href="#aboutMe"> About Me </a>
-        <a class="navbar-item" href="#projects"> Projects </a>
-        <a class="navbar-item" href="#footerPage"> Contact Me </a>
-      </div>
+  <style>
+    :root {
+      --accent: #0f766e;
+      --accent-hover: #115e59;
+      --accent-soft: rgba(15, 118, 110, 0.1);
+      --accent-border: rgba(15, 118, 110, 0.25);
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-alt: #f1f5f9;
+      --text: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 8px 24px -4px rgba(15, 23, 42, 0.08);
+      --nav-bg: rgba(255, 255, 255, 0.88);
+      --radius: 14px;
+    }
 
-      <div class="navbar-end">
-        <div class="navbar-item">
-          <div class="field is-grouped">
-            <p class="control">
-            <div class="select is-success">
-              <select id="selectTheme">
-                <option>Select Theme</option>
-                <option>Dark</option>
-                <option>Danger</option>
-                <option>Info</option>
-                <option>Link</option>
-                <option>Primary</option>
-                <option>Success</option>
-                <option>Warning</option>
-              </select>
-            </div>
-            </p>
-            <p class="control">
-              <a class="button is-primary" id="btnDownload">
-                <span class="icon">
-                  <i class="fas fa-download"></i>
-                </span>
-                <span>Download</span>
-              </a>
-            </p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </nav>
-  <section class="section">
-    <div id="resumeDetails" class="container">
-      <div class="columns">
-        <div class="column">
-          <div id="aboutMe" class="card">
-            <div class="card-content">
-              <p class="title has-text-centered has-text-primary">
-                Tamilselvan Ranganathan
-              </p>
-              <div class="content is-normal">
-                <ul>
-                  <li>Web and Windows Application developer with <strong><span id="totalExp">9 years 7
-                        months</span></strong> of successful career by commendable performance in <strong>ASP.NET Core,
-                      MVC, C#,
-                      Web API, Web Services, Angular, JavaScript, jQuery, CSS, HTML and SQL Server.</strong></li>
-                  <li>Designed and developed N-tire web application using <strong>ASP.NET core, Angular</strong> as
-                    front end and
-                    securing using <strong>JWT token.</strong></li>
-                  <li>Hands on and implemented MVC core concepts like <strong>Dependency injection, Middle wares and
-                      Session
-                      management techniques.</strong></li>
-                  <li>Worked in Azure Cloud on services like <strong>Azure Functions, Azure Service Bus, Cosmo DB and
-                      Azure
-                      Search.</strong></li>
-                  <li>Skilled in developing systems built on <strong>SQL Server</strong> using Tables, Views, Functions
-                    and Stored
-                    Procedures and maintaining the database, including requirement analysis, design, data conversion,
-                    loading and implementation.</li>
-                  <li>Having good experience in database like <strong>Mongo DB and Firebase.</strong></li>
-                  <li>Hands on experience in third party libraries like <strong>NService Bus.</strong></li>
-                  <li>Worked in an <strong>Agile team</strong> of .NET developers for a fast-paced software development
-                    firm.</li>
-                  <li>Develop <strong>Technical documentation</strong> to define the system components, development
-                    environment and implementation planning/strategies</li>
-                </ul>
-              </div>
-            </div>
-            <footer class="card-footer">
-              <p class="card-footer-item">
-                <span>
-                  <a id="github" class="has-text-primary" href="https://github.com/ranganathanselvan">GitHub</a>
-                </span>
-              </p>
-              <p class="card-footer-item">
-                <span>
-                  <a id="linkedin" class="has-text-primary"
-                    href="https://www.linkedin.com/in/tamilselvan-ranganathan-91399622/">LinkedIn</a>
-                </span>
-              </p>
-            </footer>
-          </div>
-        </div>
-      </div>
+    [data-theme="dark"] {
+      --accent: #2dd4bf;
+      --accent-hover: #14b8a6;
+      --accent-soft: rgba(45, 212, 191, 0.12);
+      --accent-border: rgba(45, 212, 191, 0.3);
+      --bg: #0b1120;
+      --surface: #111827;
+      --surface-alt: #1e293b;
+      --text: #f1f5f9;
+      --text-secondary: #cbd5e1;
+      --text-muted: #94a3b8;
+      --border: #1e293b;
+      --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+      --shadow-md: 0 10px 28px -4px rgba(0, 0, 0, 0.45);
+      --nav-bg: rgba(17, 24, 39, 0.88);
+    }
 
-      <div class="columns">
-        <div class="column">
-          <article class="message is-primary">
-            <div class="message-header">
-              <p>Education</p>
-            </div>
-            <div class="message-body">
-              <p>
-                B.E. in Computer Science and Engineering at
-                <strong>Vel Tech Multitech Dr. RR Dr. SR Engineering
-                  College</strong> Chennai, India
-                (2006 - 2010)
-              </p>
-            </div>
-          </article>
-        </div>
-      </div>
+    [data-theme="indigo"] {
+      --accent: #4f46e5;
+      --accent-hover: #4338ca;
+      --accent-soft: rgba(79, 70, 229, 0.1);
+      --accent-border: rgba(79, 70, 229, 0.25);
+    }
 
-      <h4 class="title is-4 has-text-primary">Skills</h4>
-      <div class="columns">
-        <div class="column">
-          <article class="message is-primary">
-            <div class="message-header">
-              <p>Front End</p>
-            </div>
-            <div class="message-body">
-              <ul>
-                <li>ASP.NET Core</li>
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>JavaScript</li>
-                <li>JQuery</li>
-                <li>Angular</li>
-              </ul>
-            </div>
-          </article>
-        </div>
-        <div class="column">
-          <article class="message is-primary">
-            <div class="message-header">
-              <p>Back End & Database</p>
-            </div>
-            <div class="message-body">
-              <ul>
-                <li>Web API</li>
-                <li>Web Services</li>
-                <li>NService Bus</li>
-                <li>SQL Server</li>
-                <li>Mongo DB</li>
-                <li>Firebase Realtime DB</li>
-              </ul>
-            </div>
-          </article>
-        </div>
-        <div class="column">
-          <article class="message is-primary">
-            <div class="message-header">
-              <p>Programming</p>
-            </div>
-            <div class="message-body">
-              <ul>
-                <li>C#</li>
-              </ul>
-            </div>
-          </article>
-        </div>
-        <div class="column">
-          <article class="message is-primary">
-            <div class="message-header">
-              <p>Cloud</p>
-            </div>
-            <div class="message-body">
-              <ul>
-                <li>Azure</li>
-              </ul>
-            </div>
-          </article>
-        </div>
-      </div>
+    [data-theme="ocean"] {
+      --accent: #0284c7;
+      --accent-hover: #0369a1;
+      --accent-soft: rgba(2, 132, 199, 0.1);
+      --accent-border: rgba(2, 132, 199, 0.25);
+    }
 
-      <h4 class="title is-4 has-text-primary">Work</h4>
-      <div class="columns">
-        <div class="column">
-          <article class="message is-primary">
-            <div class="message-body">
-              <p><strong>MSys Technologies Pvt. Ltd.</strong></p>
-              <p>March 2022 - Current</p>
-              <p>Technical Lead</p>
-            </div>
-          </article>
-        </div>
-        <div class="column">
-          <article class="message is-primary">
-            <div class="message-body">
-              <p><strong>Rencata (SSG Consulting Pvt. Ltd.)</strong></p>
-              <p>Jan 2020 - March 2022</p>
-              <p>Assistant Technical Lead</p>
-            </div>
-          </article>
-        </div>
-        <div class="column">
-          <article class="message is-primary">
-            <div class="message-body">
-              <p><strong>Infosys</strong></p>
-              <p>Nov 2014 - Dec 2019</p>
-              <p>Senior Associate Consultant</p>
-            </div>
-          </article>
-        </div>
-        <div class="column">
-          <article class="message is-primary">
-            <div class="message-body">
-              <p><strong>Nsoft (India) Service Pvt. Ltd.</strong></p>
-              <p>May 2012 - Oct 2014</p>
-              <p>Software Engineer</p>
-            </div>
-          </article>
-        </div>
-      </div>
+    [data-theme="crimson"] {
+      --accent: #be123c;
+      --accent-hover: #9f1239;
+      --accent-soft: rgba(190, 18, 60, 0.1);
+      --accent-border: rgba(190, 18, 60, 0.25);
+    }
 
-      <h4 id="projects" class="title is-4 has-text-primary">Projects</h4>
-      <div class="columns">
-        <div class="column is-two-thirds">
-          <article class="message is-primary">
-            <div class="message-header">
-              <p>
-                <strong>Project 1 - CUDL</strong> <small>(Jan 2020 - Current)</small>
-              </p>
-            </div>
-            <div class="message-body">
-              <p><strong>Technologies Used: C#, ASP.NET Core, MVC, Angular, Web API, JavaScript, NServiceBus, SQL
-                  Server, Mongo DB, Cosmo DB, Azure Search, Firebase.</strong></p>
-              <p>
-                CUDL is a service through which individuals are able to get loans at auto dealerships which are financed
-                through a credit union (with their rates) instead of the dealership and its rates. CUDL’s proprietary
-                platform has been redesigned to make it easier than ever to access pre-approvals, increase processing
-                speed, and get quicker loan decisions. CUDL serves as a single source to streamline the financing
-                process
-                and offer more options for faster funding.
-              </p>
-            </div>
-          </article>
-        </div>
-        <div class="column"></div>
-        <div class="column"></div>
-      </div>
-      <div class="columns">
-        <div class="column"></div>
-        <div class="column"></div>
-        <div class="column is-two-thirds">
-          <article class="message is-primary">
-            <div class="message-header">
-              <p>
-                <strong>Project 2 - Digital Decline – Print Automation </strong> <small>(Feb 2019 - Dev 2019)</small>
-              </p>
-            </div>
-            <div class="message-body">
-              <p><strong>Technologies Used: NodeJS, C#, Web API Core, JavaScript, Inspire Designer, Inspire
-                  Scaler</strong></p>
-              <p>
-                Automating the manual post composition process using Inspire Designer and Inspire Scaler. End customer
-                are expecting their proposal, Account Opening form, Brochure and other static document in paper.
-                Existing workflow will generate the Proposal, Account opening form and Brochure and send to home office
-                team. Home office team will merge the Proposal, Account opening form and Brochure alone with static
-                documents manually. New system will automate the manual process, merging the documents using the inspire
-                designer.
-              </p>
-            </div>
-          </article>
-        </div>
-      </div>
-      <div class="columns">
-        <div class="column is-two-thirds">
-          <article class="message is-primary">
-            <div class="message-header">
-              <p>
-                <strong>Project 3 - DCPS (Digital Content & Process Solutions) </strong> <small>(Feb 2018 - Jan
-                  2019)</small>
-              </p>
-            </div>
-            <div class="message-body">
-              <p><strong>Technologies Used: CSF, Inspire Designer, Inspire Automation</strong></p>
-              <p>
-                DCPS is the process solution opted through which all the legacy code which is currently in Mainframes &
-                CSF Designer would be migrated to Quadient Automation & Quadient Inspire tool. All the code in the
-                mainframes would be migrated to Quadient Automation and the content created as part of CSF designer will
-                be migrated to Quadient Inspire. Build a solution to the client to automate the post composition process
-                using Inspire Designer modules which it is handled by the client as manual process. Worked as
-                specialized developer to develop the automated solution for post composition.
-              </p>
-            </div>
-          </article>
-        </div>
-        <div class="column"></div>
-        <div class="column"></div>
-      </div>
-      <div class="columns">
-        <div class="column"></div>
-        <div class="column"></div>
-        <div class="column is-two-thirds">
-          <article class="message is-primary">
-            <div class="message-header">
-              <p>
-                <strong>Project 4 - DOCGEN COMPOSITION </strong> <small>(Aug 2016 - Jan 2018)</small>
-              </p>
-            </div>
-            <div class="message-body">
-              <p><strong>Technologies Used: HP Exstream, Inspire Designer, Inspire Automation, HTML, C#, Web API,
-                  Angular JS, CSS, and JavaScript.</strong></p>
-              <p>
-                This project is aimed at providing support for multiple applications in OpenText Exstream and as well
-                development of new forms & migration of forms from OpenText Exstream to GMC. The project involves
-                analyzing the new requirements & existing forms, design and develop using Exstream and GMC. It requires
-                understanding of the various print devices & auto delivery to the end users both through paper printing
-                & various electronic media.
-              </p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </div>
-  </section>
-  <section>
-    <!--Begin: Star-Clicks.com HTML Code-->
-    <script type='text/javascript' src='https://www.star-clicks.com/secure/ads.php?pid=77821292853333342'></script>
-    <!-- End: Star-Clicks.com -->
-  </section>
-  <section class="section">
-    <footer id="footerPage" class="footer">
-      <div id="divFooter" class="has-text-centered">
-        <p class="has-text-primary">Tamilselvan Ranganathan</p>
-        <p class="has-text-primary">Chennai, India</p>
-        <button class="button is-small">
-          <span class="icon">
-            <i class="fas fa-envelope"></i>
-          </span>
-          <a id="btnEmailMe" class="has-text-primary" href="mailto:ranganathanselvan@gmail.com">Email Me</a>
-        </button>
-      </div>
-    </footer>
-  </section>
+    [data-theme="amber"] {
+      --accent: #b45309;
+      --accent-hover: #92400e;
+      --accent-soft: rgba(180, 83, 9, 0.1);
+      --accent-border: rgba(180, 83, 9, 0.25);
+    }
 
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.9.3/html2pdf.bundle.min.js"></script>
-  <script src="https://code.jquery.com/jquery-3.6.0.min.js"
-    integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
 
-  <script>
-    window.onload = function ()
-    {
-      document.getElementById("btnDownload")
-        .addEventListener("click", () =>
-        {
-          const resumeDetails = this.document.getElementById("resumeDetails");
-          var opt = {
-            margin: 0.25,
-            filename: 'Tamilselvan_Resume.pdf',
-            image: { type: 'jpeg', quality: 0.98 },
-            html2canvas: { scale: 2 },
-            jsPDF: { unit: 'in', format: 'letter', orientation: 'portrait' }
-          };
-          html2pdf().from(resumeDetails).set(opt).save();
-        });
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 84px;
+    }
 
-      function dateDiff(startingDate, endingDate)
-      {
-        var startDate = new Date(new Date(startingDate).toISOString().substr(0, 10));
-        if (!endingDate)
-        {
-          endingDate = new Date().toISOString().substr(0, 10);    // need date in YYYY-MM-DD format
-        }
-        var endDate = new Date(endingDate);
-        if (startDate > endDate)
-        {
-          var swap = startDate;
-          startDate = endDate;
-          endDate = swap;
-        }
-        var startYear = startDate.getFullYear();
-        var february = (startYear % 4 === 0 && startYear % 100 !== 0) || startYear % 400 === 0 ? 29 : 28;
-        var daysInMonth = [31, february, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
+    body {
+      margin: 0;
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
 
-        var yearDiff = endDate.getFullYear() - startYear;
-        var monthDiff = endDate.getMonth() - startDate.getMonth();
-        if (monthDiff < 0)
-        {
-          yearDiff--;
-          monthDiff += 12;
-        }
-        var dayDiff = endDate.getDate() - startDate.getDate();
-        if (dayDiff < 0)
-        {
-          if (monthDiff > 0)
-          {
-            monthDiff--;
-          } else
-          {
-            yearDiff--;
-            monthDiff = 11;
-          }
-          dayDiff += daysInMonth[startDate.getMonth()];
-        }
-        if (dayDiff >= 10)
-        {
-          monthDiff++;
-        }
-        if (monthDiff == 12)
-        {
-          yearDiff++;
-        }
-        if (monthDiff == 0 || monthDiff == 12)
-        {
-          return yearDiff + ' Years';
-        } else
-        {
-          return yearDiff + ' years ' + monthDiff + ' months'
-        }
+    h1, h2, h3, h4 {
+      font-family: "Plus Jakarta Sans", "Inter", sans-serif;
+      margin: 0;
+      line-height: 1.25;
+      color: var(--text);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    a:hover {
+      color: var(--accent-hover);
+    }
+
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    /* Navbar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--nav-bg);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .navbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--text);
+    }
+
+    .brand-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--accent);
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 0.9rem;
+      letter-spacing: -0.02em;
+    }
+
+    [data-theme="dark"] .brand-badge {
+      color: #0b1120;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    .nav-links a {
+      color: var(--text-secondary);
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .theme-select {
+      appearance: none;
+      background-color: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.48rem 2rem 0.48rem 0.75rem;
+      font-size: 0.85rem;
+      font-weight: 500;
+      font-family: inherit;
+      cursor: pointer;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='%2364748b' viewBox='0 0 16 16'%3E%3Cpath d='M7.247 11.14 2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 0.7rem center;
+      transition: border-color 0.2s ease;
+    }
+
+    .theme-select:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.05rem;
+      border-radius: 10px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: all 0.2s ease;
+      text-decoration: none;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      color: #ffffff;
+      transform: translateY(-1px);
+    }
+
+    [data-theme="dark"] .btn-primary {
+      color: #0b1120;
+    }
+
+    [data-theme="dark"] .btn-primary:hover {
+      color: #0b1120;
+    }
+
+    .btn-outline {
+      background: var(--surface);
+      color: var(--text);
+      border-color: var(--border);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    .nav-toggle {
+      display: none;
+      background: transparent;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: var(--text);
+      width: 38px;
+      height: 38px;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    /* Main Content */
+    main {
+      padding: 2.25rem 0 3rem;
+    }
+
+    .section-block {
+      margin-top: 2.75rem;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .section-header h2 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .section-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.95rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .card:hover {
+      box-shadow: var(--shadow-md);
+      border-color: var(--accent-border);
+    }
+
+    /* Hero / About Card */
+    .hero-card {
+      padding: 2.25rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: var(--accent);
+    }
+
+    .hero-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1.25rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-name {
+      font-size: clamp(1.75rem, 3vw, 2.35rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .hero-role {
+      margin-top: 0.35rem;
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 0.75rem;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .hero-meta span {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .hero-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+
+    .summary-list {
+      margin: 1.35rem 0 0;
+      padding-left: 1.2rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 0.65rem 2rem;
+    }
+
+    .summary-list li {
+      color: var(--text-secondary);
+      font-size: 0.94rem;
+    }
+
+    .summary-list li strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    /* Grids */
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1rem;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.25rem;
+    }
+
+    /* Skills */
+    .skill-card h3 {
+      font-size: 0.98rem;
+      font-weight: 700;
+      margin-bottom: 0.85rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--text);
+    }
+
+    .skill-card h3 i {
+      color: var(--accent);
+    }
+
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 0.28rem 0.68rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 500;
+      background: var(--surface-alt);
+      color: var(--text-secondary);
+      border: 1px solid var(--border);
+    }
+
+    .tag-accent {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-color: var(--accent-border);
+    }
+
+    /* Experience Timeline */
+    .timeline {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+    }
+
+    .exp-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.5rem;
+      border-left: 3px solid var(--accent);
+    }
+
+    .exp-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .exp-company {
+      font-size: 1.02rem;
+      font-weight: 700;
+    }
+
+    .exp-period {
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      white-space: nowrap;
+    }
+
+    .exp-role {
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+      font-weight: 500;
+    }
+
+    /* Projects */
+    .project-card {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    .project-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .project-title {
+      font-size: 1.06rem;
+      font-weight: 700;
+    }
+
+    .project-desc {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+    }
+
+    /* Education */
+    .edu-card {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .edu-degree {
+      font-size: 1.02rem;
+      font-weight: 700;
+    }
+
+    .edu-school {
+      margin: 0.25rem 0 0;
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+    }
+
+    /* Footer */
+    .footer {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      padding: 2.25rem 0;
+      margin-top: 2rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .footer-info h3 {
+      font-size: 1.05rem;
+      font-weight: 700;
+    }
+
+    .footer-info p {
+      margin: 0.2rem 0 0;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .footer-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-toggle {
+        display: inline-flex;
       }
 
-      $('#totalExp').html(dateDiff('2012-05-02'));
-      $('#selectTheme').change(function ()
-      {
-        var theme = $('#selectTheme').val();
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 68px;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: flex-start;
+        background: var(--surface);
+        border-bottom: 1px solid var(--border);
+        padding: 1rem 1.25rem;
+        gap: 0.85rem;
+        box-shadow: var(--shadow-md);
+      }
 
-        $(".message").removeClass("is-dark");
-        $(".message").removeClass("is-danger");
-        $(".message").removeClass("is-info");
-        $(".message").removeClass("is-link");
-        $(".message").removeClass("is-primary");
-        $(".message").removeClass("is-success");
-        $(".message").removeClass("is-warning");
+      .nav-links.is-open {
+        display: flex;
+      }
 
-        $(".title").removeClass("has-text-dark");
-        $(".title").removeClass("has-text-danger");
-        $(".title").removeClass("has-text-info");
-        $(".title").removeClass("has-text-link");
-        $(".title").removeClass("has-text-primary");
-        $(".title").removeClass("has-text-success");
-        $(".title").removeClass("has-text-warning");
+      .grid-2,
+      .grid-4,
+      .timeline {
+        grid-template-columns: 1fr;
+      }
 
-        $(".navbar").removeClass("is-dark");
-        $(".navbar").removeClass("is-danger");
-        $(".navbar").removeClass("is-info");
-        $(".navbar").removeClass("is-link");
-        $(".navbar").removeClass("is-primary");
-        $(".navbar").removeClass("is-success");
-        $(".navbar").removeClass("is-warning");
+      .hero-card {
+        padding: 1.5rem;
+      }
 
-        $("a").removeClass("is-dark");
-        $("a").removeClass("is-danger");
-        $("a").removeClass("is-info");
-        $("a").removeClass("is-link");
-        $("a").removeClass("is-primary");
-        $("a").removeClass("is-success");
-        $("a").removeClass("is-warning");
+      .summary-list {
+        grid-template-columns: 1fr;
+      }
+    }
 
-        $("#github").removeClass("has-text-dark");
-        $("#github").removeClass("has-text-danger");
-        $("#github").removeClass("has-text-info");
-        $("#github").removeClass("has-text-link");
-        $("#github").removeClass("has-text-primary");
-        $("#github").removeClass("has-text-success");
-        $("#github").removeClass("has-text-warning");
+    /* Print / PDF */
+    @media print {
+      .navbar,
+      .footer-actions {
+        display: none !important;
+      }
 
-        $("#linkedin").removeClass("has-text-dark");
-        $("#linkedin").removeClass("has-text-danger");
-        $("#linkedin").removeClass("has-text-info");
-        $("#linkedin").removeClass("has-text-link");
-        $("#linkedin").removeClass("has-text-primary");
-        $("#linkedin").removeClass("has-text-success");
-        $("#linkedin").removeClass("has-text-warning");
+      body {
+        background: #ffffff;
+        color: #0f172a;
+      }
 
-        $("#divFooter p").removeClass("has-text-dark");
-        $("#divFooter p").removeClass("has-text-danger");
-        $("#divFooter p").removeClass("has-text-info");
-        $("#divFooter p").removeClass("has-text-link");
-        $("#divFooter p").removeClass("has-text-primary");
-        $("#divFooter p").removeClass("has-text-success");
-        $("#divFooter p").removeClass("has-text-warning");
+      .card {
+        box-shadow: none;
+        border-color: #cbd5e1;
+      }
+    }
+  </style>
+</head>
 
-        $("#btnEmailMe").removeClass("has-text-dark");
-        $("#btnEmailMe").removeClass("has-text-danger");
-        $("#btnEmailMe").removeClass("has-text-info");
-        $("#btnEmailMe").removeClass("has-text-link");
-        $("#btnEmailMe").removeClass("has-text-primary");
-        $("#btnEmailMe").removeClass("has-text-success");
-        $("#btnEmailMe").removeClass("has-text-warning");
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a class="brand" href="#aboutMe">
+        <span class="brand-badge">TR</span>
+        <span>Tamil Selvan R.</span>
+      </a>
 
-        $(".select").removeClass("is-dark");
-        $(".select").removeClass("is-danger");
-        $(".select").removeClass("is-info");
-        $(".select").removeClass("is-link");
-        $(".select").removeClass("is-primary");
-        $(".select").removeClass("is-success");
-        $(".select").removeClass("is-warning");
+      <nav id="primaryNav" class="nav-links" aria-label="Primary navigation">
+        <a href="#aboutMe">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
 
-        if (theme === "Dark")
-        {
-          $(".message").addClass("is-dark");
-          $(".title").addClass("has-text-dark");
-          $(".navbar").addClass("is-dark");
-          $("a").addClass("is-dark");
-          $("#github").addClass("has-text-dark");
-          $("#linkedin").addClass("has-text-dark");
-          $("#divFooter p").addClass("has-text-dark");
-          $("#btnEmailMe").addClass("has-text-dark");
-          $(".select").addClass("is-dark");
-        } else if (theme === "Danger")
-        {
-          $(".message").addClass("is-danger");
-          $(".title").addClass("has-text-danger");
-          $(".navbar").addClass("is-danger");
-          $("a").addClass("is-danger");
-          $("#github").addClass("has-text-danger");
-          $("#linkedin").addClass("has-text-danger");
-          $("#divFooter p").addClass("has-text-danger");
-          $("#btnEmailMe").addClass("has-text-danger");
-          $(".select").addClass("is-danger");
-        } else if (theme === "Info")
-        {
-          $(".message").addClass("is-info");
-          $(".title").addClass("has-text-info");
-          $(".navbar").addClass("is-info");
-          $("a").addClass("is-info");
-          $("#github").addClass("has-text-info");
-          $("#linkedin").addClass("has-text-info");
-          $("#divFooter p").addClass("has-text-info");
-          $("#btnEmailMe").addClass("has-text-info");
-          $(".select").addClass("is-info");
-        } else if (theme === "Link")
-        {
-          $(".message").addClass("is-link");
-          $(".title").addClass("has-text-link");
-          $(".navbar").addClass("is-link");
-          $("a").addClass("is-link");
-          $("#github").addClass("has-text-link");
-          $("#linkedin").addClass("has-text-link");
-          $("#divFooter p").addClass("has-text-link");
-          $("#btnEmailMe").addClass("has-text-link");
-          $(".select").addClass("is-link");
-        } else if (theme === "Primary")
-        {
-          $(".message").addClass("is-primary");
-          $(".title").addClass("has-text-primary");
-          $(".navbar").addClass("is-primary");
-          $("a").addClass("is-primary");
-          $("#github").addClass("has-text-primary");
-          $("#linkedin").addClass("has-text-primary");
-          $("#divFooter p").addClass("has-text-primary");
-          $("#btnEmailMe").addClass("has-text-primary");
-          $(".select").addClass("is-primary");
-        } else if (theme === "Success")
-        {
-          $(".message").addClass("is-success");
-          $(".title").addClass("has-text-success");
-          $(".navbar").addClass("is-success");
-          $("a").addClass("is-success");
-          $("#github").addClass("has-text-success");
-          $("#linkedin").addClass("has-text-success");
-          $("#divFooter p").addClass("has-text-success");
-          $("#btnEmailMe").addClass("has-text-success");
-          $(".select").addClass("is-success");
-        } else if (theme === "Warning")
-        {
-          $(".message").addClass("is-warning");
-          $(".title").addClass("has-text-warning");
-          $(".navbar").addClass("is-warning");
-          $("a").addClass("is-warning");
-          $("#github").addClass("has-text-warning");
-          $("#linkedin").addClass("has-text-warning");
-          $("#divFooter p").addClass("has-text-warning");
-          $("#btnEmailMe").addClass("has-text-warning");
-          $(".select").addClass("is-warning");
-        } else
-        {
-          $(".message").addClass("is-primary");
-          $(".title").addClass("has-text-primary");
-          $(".navbar").addClass("is-primary");
-          $("a").addClass("is-primary");
-          $("#github").addClass("has-text-primary");
-          $("#linkedin").addClass("has-text-primary");
-          $("#divFooter p").addClass("has-text-primary");
-          $("#btnEmailMe").addClass("has-text-primary");
-          $(".select").addClass("is-primary");
+      <div class="nav-actions">
+        <select id="selectTheme" class="theme-select" aria-label="Select color theme">
+          <option value="default">Teal (Default)</option>
+          <option value="indigo">Indigo</option>
+          <option value="ocean">Ocean Blue</option>
+          <option value="crimson">Crimson</option>
+          <option value="amber">Amber</option>
+          <option value="dark">Dark Mode</option>
+        </select>
+
+        <button type="button" class="btn btn-primary" id="btnDownload">
+          <i class="fas fa-download" aria-hidden="true"></i>
+          <span>Download PDF</span>
+        </button>
+
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <i class="fas fa-bars" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div id="resumeDetails" class="container">
+      <!-- About / Hero -->
+      <section id="aboutMe" class="card hero-card">
+        <div class="hero-top">
+          <div>
+            <h1 class="hero-name">Tamil Selvan R.</h1>
+            <p class="hero-role">Technical Lead &middot; Full-Stack .NET, Angular &amp; Azure Developer</p>
+            <div class="hero-meta">
+              <span><i class="fas fa-briefcase" aria-hidden="true"></i> <strong id="totalExp">10+ years</strong> experience</span>
+              <span><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Chennai, India</span>
+            </div>
+          </div>
+
+          <div class="hero-links">
+            <a id="github" class="btn btn-outline" href="https://github.com/ranganathanselvan" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-github" aria-hidden="true"></i>
+              <span>GitHub</span>
+            </a>
+            <a id="linkedin" class="btn btn-outline" href="https://www.linkedin.com/in/tamilselvan-ranganathan-91399622/" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-linkedin" aria-hidden="true"></i>
+              <span>LinkedIn</span>
+            </a>
+            <a class="btn btn-primary" href="mailto:ranganathanselvan@gmail.com">
+              <i class="fas fa-envelope" aria-hidden="true"></i>
+              <span>Email Me</span>
+            </a>
+          </div>
+        </div>
+
+        <ul class="summary-list">
+          <li>Web and Windows application developer specializing in <strong>ASP.NET Core, MVC, C#, Web API, Angular, JavaScript, jQuery, CSS, HTML, and SQL Server</strong>.</li>
+          <li>Designed and developed N-tier web applications using <strong>ASP.NET Core, Angular</strong>, and <strong>JWT token</strong> authentication.</li>
+          <li>Implemented core MVC patterns including <strong>Dependency Injection, Middleware, and Session Management</strong>.</li>
+          <li>Experienced with <strong>Azure Cloud</strong> services including <strong>Azure Functions, Service Bus, Cosmos DB, and Azure Search</strong>.</li>
+          <li>Skilled in <strong>SQL Server</strong> database design, Tables, Views, Functions, Stored Procedures, data conversion, and optimization.</li>
+          <li>Hands-on experience with NoSQL databases such as <strong>MongoDB</strong> and <strong>Firebase Realtime DB</strong>, plus messaging with <strong>NServiceBus</strong>.</li>
+          <li>Proven track record in <strong>Agile</strong> .NET teams delivering enterprise software and comprehensive <strong>technical documentation</strong>.</li>
+        </ul>
+      </section>
+
+      <!-- Skills -->
+      <section id="skills" class="section-block">
+        <div class="section-header">
+          <span class="section-icon"><i class="fas fa-layer-group" aria-hidden="true"></i></span>
+          <h2>Technical Skills</h2>
+        </div>
+
+        <div class="grid-4">
+          <article class="card skill-card">
+            <h3><i class="fas fa-code" aria-hidden="true"></i> Front End</h3>
+            <div class="tag-list">
+              <span class="tag">ASP.NET Core</span>
+              <span class="tag">Angular</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">jQuery</span>
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+            </div>
+          </article>
+
+          <article class="card skill-card">
+            <h3><i class="fas fa-server" aria-hidden="true"></i> Back End &amp; Database</h3>
+            <div class="tag-list">
+              <span class="tag">Web API</span>
+              <span class="tag">Web Services</span>
+              <span class="tag">NServiceBus</span>
+              <span class="tag">SQL Server</span>
+              <span class="tag">MongoDB</span>
+              <span class="tag">Firebase Realtime DB</span>
+            </div>
+          </article>
+
+          <article class="card skill-card">
+            <h3><i class="fas fa-terminal" aria-hidden="true"></i> Programming</h3>
+            <div class="tag-list">
+              <span class="tag tag-accent">C#</span>
+              <span class="tag">.NET Core</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">T-SQL</span>
+            </div>
+          </article>
+
+          <article class="card skill-card">
+            <h3><i class="fas fa-cloud" aria-hidden="true"></i> Cloud &amp; Tools</h3>
+            <div class="tag-list">
+              <span class="tag tag-accent">Microsoft Azure</span>
+              <span class="tag">Azure Functions</span>
+              <span class="tag">Service Bus</span>
+              <span class="tag">Cosmos DB</span>
+              <span class="tag">Azure Search</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Work Experience -->
+      <section id="experience" class="section-block">
+        <div class="section-header">
+          <span class="section-icon"><i class="fas fa-building" aria-hidden="true"></i></span>
+          <h2>Work Experience</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="card exp-card">
+            <div class="exp-top">
+              <h3 class="exp-company">Aziro Technologies (formerly MSys Technologies)</h3>
+              <span class="exp-period">Mar 2022 &ndash; Present</span>
+            </div>
+            <p class="exp-role">Technical Lead</p>
+          </article>
+
+          <article class="card exp-card">
+            <div class="exp-top">
+              <h3 class="exp-company">Rencata (SSG Consulting Pvt. Ltd.)</h3>
+              <span class="exp-period">Jan 2020 &ndash; Mar 2022</span>
+            </div>
+            <p class="exp-role">Assistant Technical Lead</p>
+          </article>
+
+          <article class="card exp-card">
+            <div class="exp-top">
+              <h3 class="exp-company">Infosys</h3>
+              <span class="exp-period">Nov 2014 &ndash; Dec 2019</span>
+            </div>
+            <p class="exp-role">Senior Associate Consultant</p>
+          </article>
+
+          <article class="card exp-card">
+            <div class="exp-top">
+              <h3 class="exp-company">Nsoft (India) Service Pvt. Ltd.</h3>
+              <span class="exp-period">May 2012 &ndash; Oct 2014</span>
+            </div>
+            <p class="exp-role">Software Engineer</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects" class="section-block">
+        <div class="section-header">
+          <span class="section-icon"><i class="fas fa-folder-open" aria-hidden="true"></i></span>
+          <h2>Key Projects</h2>
+        </div>
+
+        <div class="grid-2">
+          <article class="card project-card">
+            <div class="project-header">
+              <h3 class="project-title">UNO &mdash; Underwriting &amp; Merchant Management</h3>
+              <span class="exp-period">Jan 2023 &ndash; Present</span>
+            </div>
+            <p class="project-desc">
+              UNO is Nuvei's internal underwriting and merchant management application. Teams use it to review merchant
+              applications, approve products such as credit card processing and ACH, and keep each merchant's records
+              up to date. It works with the online Sales Center, where applications are submitted, and with Nuvei Connect,
+              where approved merchants are set up. It also has a My Reports area that gives staff the numbers they
+              need. In short, it's the place that takes a merchant from application to approval and then supports them
+              afterward.
+            </p>
+            <div class="tag-list">
+              <span class="tag tag-accent">C#</span>
+              <span class="tag tag-accent">ASP.NET Core</span>
+              <span class="tag">VB.NET</span>
+              <span class="tag">Web API</span>
+              <span class="tag">Web Services</span>
+              <span class="tag">SQL Server</span>
+              <span class="tag tag-accent">AI: Copilot</span>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div class="project-header">
+              <h3 class="project-title">CUDL &mdash; Indirect Auto Lending Platform</h3>
+              <span class="exp-period">Jan 2020 &ndash; March 2022</span>
+            </div>
+            <p class="project-desc">
+              CUDL enables individuals to secure auto dealership loans financed directly through credit unions with
+              competitive rates. Redesigned the proprietary platform to streamline pre-approvals, accelerate processing
+              speed, and deliver faster loan decisions and funding.
+            </p>
+            <div class="tag-list">
+              <span class="tag tag-accent">C#</span>
+              <span class="tag tag-accent">ASP.NET Core</span>
+              <span class="tag">Angular</span>
+              <span class="tag">Web API</span>
+              <span class="tag">NServiceBus</span>
+              <span class="tag">SQL Server</span>
+              <span class="tag">MongoDB</span>
+              <span class="tag">Cosmos DB</span>
+              <span class="tag">Azure Search</span>
+              <span class="tag">Firebase</span>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div class="project-header">
+              <h3 class="project-title">Digital Decline &mdash; Print Automation</h3>
+              <span class="exp-period">Feb 2019 &ndash; Dec 2019</span>
+            </div>
+            <p class="project-desc">
+              Automated the manual post-composition workflow using Inspire Designer and Inspire Scaler. Replaced manual
+              home-office merging of proposals, account opening forms, brochures, and static documents with an automated
+              document composition pipeline.
+            </p>
+            <div class="tag-list">
+              <span class="tag tag-accent">C#</span>
+              <span class="tag tag-accent">Web API Core</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">Inspire Designer</span>
+              <span class="tag">Inspire Scaler</span>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div class="project-header">
+              <h3 class="project-title">DCPS &mdash; Digital Content &amp; Process Solutions</h3>
+              <span class="exp-period">Feb 2018 &ndash; Jan 2019</span>
+            </div>
+            <p class="project-desc">
+              Migrated legacy Mainframe code and CSF Designer templates to Quadient Automation and Quadient Inspire.
+              Served as a specialized developer to build an automated post-composition solution replacing manual client
+              processing.
+            </p>
+            <div class="tag-list">
+              <span class="tag tag-accent">Quadient Inspire</span>
+              <span class="tag">Inspire Automation</span>
+              <span class="tag">CSF Designer</span>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div class="project-header">
+              <h3 class="project-title">DocGen Composition &amp; Migration</h3>
+              <span class="exp-period">Aug 2016 &ndash; Jan 2018</span>
+            </div>
+            <p class="project-desc">
+              Supported multiple OpenText Exstream applications, developed new customer forms, and migrated legacy forms
+              from OpenText Exstream to GMC Inspire, supporting automated multi-channel delivery across print and
+              electronic media.
+            </p>
+            <div class="tag-list">
+              <span class="tag tag-accent">HP Exstream</span>
+              <span class="tag">Inspire Designer</span>
+              <span class="tag">C#</span>
+              <span class="tag">Web API</span>
+              <span class="tag">AngularJS</span>
+              <span class="tag">HTML / CSS / JS</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Education -->
+      <section id="education" class="section-block">
+        <div class="section-header">
+          <span class="section-icon"><i class="fas fa-graduation-cap" aria-hidden="true"></i></span>
+          <h2>Education</h2>
+        </div>
+
+        <article class="card edu-card">
+          <div>
+            <h3 class="edu-degree">B.E. in Computer Science and Engineering</h3>
+            <p class="edu-school">Vel Tech Multitech Dr. Rangarajan Dr. Sakunthala Engineering College, Chennai, India</p>
+          </div>
+          <span class="exp-period">2006 &ndash; 2010</span>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <footer id="contact" class="footer">
+    <div class="container footer-inner">
+      <div class="footer-info">
+        <h3>Tamil Selvan R.</h3>
+        <p>Chennai, India &middot; Open to technical leadership and architecture discussions</p>
+      </div>
+      <div class="footer-actions">
+        <a class="btn btn-outline" href="https://github.com/ranganathanselvan" target="_blank" rel="noopener noreferrer">
+          <i class="fab fa-github" aria-hidden="true"></i>
+          <span>GitHub</span>
+        </a>
+        <a class="btn btn-outline" href="https://www.linkedin.com/in/tamilselvan-ranganathan-91399622/" target="_blank" rel="noopener noreferrer">
+          <i class="fab fa-linkedin" aria-hidden="true"></i>
+          <span>LinkedIn</span>
+        </a>
+        <a id="btnEmailMe" class="btn btn-primary" href="mailto:ranganathanselvan@gmail.com">
+          <i class="fas fa-envelope" aria-hidden="true"></i>
+          <span>ranganathanselvan@gmail.com</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script>
+    (function () {
+      function calculateExperience(startDateStr) {
+        const start = new Date(startDateStr);
+        const end = new Date();
+
+        let years = end.getFullYear() - start.getFullYear();
+        let months = end.getMonth() - start.getMonth();
+
+        if (end.getDate() < start.getDate()) {
+          months--;
+        }
+        if (months < 0) {
+          years--;
+          months += 12;
         }
 
+        const yearLabel = years === 1 ? "year" : "years";
+        if (months === 0) {
+          return `${years} ${yearLabel}`;
+        }
+        const monthLabel = months === 1 ? "month" : "months";
+        return `${years} ${yearLabel} ${months} ${monthLabel}`;
+      }
+
+      document.getElementById("totalExp").textContent = calculateExperience("2012-05-02");
+
+      // Theme switcher using CSS custom properties
+      const themeSelect = document.getElementById("selectTheme");
+      const savedTheme = localStorage.getItem("portfolio-theme") || "default";
+      if (savedTheme !== "default") {
+        document.documentElement.setAttribute("data-theme", savedTheme);
+      }
+      themeSelect.value = savedTheme;
+
+      themeSelect.addEventListener("change", function () {
+        const theme = this.value;
+        if (theme === "default") {
+          document.documentElement.removeAttribute("data-theme");
+        } else {
+          document.documentElement.setAttribute("data-theme", theme);
+        }
+        localStorage.setItem("portfolio-theme", theme);
       });
-    }
+
+      // Mobile navigation toggle
+      const navToggle = document.getElementById("navToggle");
+      const primaryNav = document.getElementById("primaryNav");
+
+      navToggle.addEventListener("click", function () {
+        const isOpen = primaryNav.classList.toggle("is-open");
+        navToggle.setAttribute("aria-expanded", String(isOpen));
+      });
+
+      primaryNav.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", function () {
+          primaryNav.classList.remove("is-open");
+          navToggle.setAttribute("aria-expanded", "false");
+        });
+      });
+
+      // PDF download with loading state
+      const btnDownload = document.getElementById("btnDownload");
+      btnDownload.addEventListener("click", function () {
+        const resumeDetails = document.getElementById("resumeDetails");
+        const label = btnDownload.querySelector("span");
+        const originalText = label.textContent;
+
+        btnDownload.disabled = true;
+        label.textContent = "Generating...";
+
+        const opt = {
+          margin: 0.35,
+          filename: "Tamil_Selvan_R_Resume.pdf",
+          image: { type: "jpeg", quality: 0.98 },
+          html2canvas: { scale: 2, useCORS: true },
+          jsPDF: { unit: "in", format: "letter", orientation: "portrait" }
+        };
+
+        html2pdf()
+          .from(resumeDetails)
+          .set(opt)
+          .save()
+          .finally(function () {
+            btnDownload.disabled = false;
+            label.textContent = originalText;
+          });
+      });
+    })();
   </script>
 </body>
 
